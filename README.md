@@ -4,7 +4,7 @@
 
 ---
 
-## Android (28)
+## Android (29)
 
 - https://github.com/Android1500/AndroidFaker
 - https://github.com/BlackSnufkin/GeckoDroid
@@ -34,6 +34,7 @@
 - https://play.google.com/store/apps/details?id=com.overlook.android.fing
 - https://play.google.com/store/apps/details?id=net.wigle.wigleandroid
 - https://play.google.com/store/apps/details?id=no.nordicsemi.android.mcp
+- https://github.com/ravindu644/Droidspaces-OSS
 
 ## RAT / C2 / Botnet (57)
 
@@ -226,7 +227,7 @@
 - https://t.co/9PVwrFlILp
 - https://t.co/SNuJiSXXSt
 
-## Scanner / Vulnerability Assessment (81)
+## Scanner / Vulnerability Assessment (82)
 
 - http://whatweb.bugscaner.com/look/
 - http://www.openvas.org/
@@ -309,8 +310,9 @@
 - https://play.google.com/store/apps/details?id=com.vulners
 - https://portswigger.net/burp
 - https://www.kitploit.com/2017/05/whitewidow-sql-vulnerability-scanner.html
+- https://github.com/edoardottt/cariddi
 
-## Recon / OSINT (74)
+## Recon / OSINT (71)
 
 - http://www.bishopfox.com/resources/tools/google-hacking-diggity/attack-tools/
 - https://dnsdumpster.com/
@@ -382,6 +384,7 @@
 - https://www.melissa.com/v2/lookups/emailcheck/email/
 - https://www.shodan.io
 - https://www.voilanorbert.com/
+- https://github.com/cipher387/osint_stuff_tool_collection
 
 ## Phishing / Initial Access (33)
 
@@ -548,7 +551,7 @@
 - https://vmray.com
 - https://yaraify.abuse.ch
 
-## Network / WiFi (40)
+## Network / WiFi (43)
 
 - https://en.hacks.gr/odigos-wifi-hacking-me-to-wifite/
 - https://github.com/BornToBeRoot/NETworkManager
@@ -590,6 +593,9 @@
 - https://play.google.com/store/apps/details?id=com.aconno.blesniffer
 - https://play.google.com/store/apps/details?id=com.eakteam.networkmanager.free
 - https://play.google.com/store/apps/details?id=com.tester.wpswpatester
+- https://github.com/net-merge/net-merge
+- https://github.com/HaxL0p4/L0p4Map
+- https://github.com/aixisstudio/Wiretap
 
 ## Anonymity / Tor / VPN (8)
 
@@ -606,7 +612,7 @@
 
 - https://github.com/m0rtem/CloudFail
 
-## AI-Powered Tools (23)
+## AI-Powered Tools (26)
 
 - https://Deepl.ai
 - https://Freedom.ai
@@ -631,8 +637,11 @@
 - https://jan.ai
 - https://lmstudio.ai/
 - https://www.nomic.ai/gpt4all
+- https://github.com/copilotkit/openbot
+- https://github.com/davila7/claude-code-templates
+- https://github.com/Casellus/LiteChat
 
-## Browser Automation / Scraping (19)
+## Browser Automation / Scraping (25)
 
 - https://github.com/BuilderIO/gpt-crawler
 - https://github.com/jo-inc/camofox-browser
@@ -658,6 +667,7 @@
 - https://github.com/browser-use/browser-use
 - https://github.com/firecrawl/firecrawl
 - https://github.com/projectdiscovery/katana
+- https://github.com/D4Vinci/Scrapling
 
 ## Data Breach / Leak Search (16)
 
@@ -820,6 +830,32 @@
 - https://github.com/kmdn-ch/phantom-ethical-redteam
 - https://github.com/loucifer-x/PROSECUTOR
 - https://github.com/senderend/ghostsurf
+
+## Free Resources / Free LLM APIs (4)
+
+- https://github.com/ripienaar/free-for-dev
+- https://github.com/tashfeenahmed/freellmapi
+- https://github.com/open-free-llm-api/awesome-freellm-apis
+- https://github.com/cheaper-inference/OmniRoute
+
+## Downloaders / Download Managers (4)
+
+- https://github.com/OpenSelena/omniget
+- https://github.com/anefzaoui/misterdownloadmanager
+- https://github.com/xifangczy/cat-catch
+- https://github.com/XiaoYouChR/Ghost-Downloader-3
+
+## Desktop Apps / Utilities (3)
+
+- https://github.com/InukaAsith/TwinDesk
+- https://github.com/crmne/zapfast
+- https://github.com/anomalyco/hex
+
+## Developer Tools (3)
+
+- https://github.com/libracoder/kiri
+- https://github.com/boracomet/go-anything
+- https://github.com/anomalyco/opencode-rune
 
 ## Other / Uncategorized Security Tools (116)
 
